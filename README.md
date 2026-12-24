@@ -17,13 +17,15 @@ dsa-learning/
 - Arrays
 - Strings
 - Linked Lists
-- Trees
+- Trees & Tries
 - Stacks & Queues
 - Graphs
 - Dynamic Programming
 - Heaps
 - Hashing
-- Searching & Sorting
+- Bit Manipulation
+- Sorting
+- Searching
 
 ## Approach
 
